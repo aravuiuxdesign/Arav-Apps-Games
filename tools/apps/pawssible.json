@@ -64,6 +64,12 @@
    ]
   ],
   [
+   "Support payments",
+   [
+    "If you choose to support Pawssible, Google Play handles the payment under its own privacy policy. We never see your card, bank or UPI details. We can see orders in our Google Play developer account, as Google provides them to us."
+   ]
+  ],
+  [
    "Where it is stored",
    [
     "Accounts, posts and photos are stored with Supabase. The app's pages are hosted on Vercel. Data travels over an encrypted connection."
