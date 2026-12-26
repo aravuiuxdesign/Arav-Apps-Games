@@ -1,0 +1,92 @@
+{
+ "id": "pet-companion",
+ "order": 40,
+ "kind": "app",
+ "name": "Pet Companion",
+ "package": "com.mantel.pets",
+ "line": "Cute 2D and 3D pets that live on your phone screen.",
+ "cover": "A 3D puppy with other pets and characters",
+ "play": "",
+ "shot": [
+  540,
+  960
+ ],
+ "shots": [
+  "Pets sitting on a phone screen",
+  "Choosing a pet",
+  "Pets with their own nature",
+  "More pets",
+  "Pet widgets"
+ ],
+ "about": [
+  "Pick a pet and put it anywhere on your screen. It sits, walks and naps while you use your phone."
+ ],
+ "points": [
+  "Hundreds of looks, half of them free",
+  "Outfits, colours and names",
+  "Up to six pets at once",
+  "Pet clocks, calendars and notes"
+ ],
+ "privacy_date": "26 December 2026",
+ "privacy": [
+  [
+   "What we collect",
+   [
+    "We do not collect any personal data. There is no account, no ads and no tracking. We do not run a server, so what you make in the app stays on your phone, except where this page says otherwise."
+   ]
+  ],
+  [
+   "What stays on your phone",
+   [
+    [
+     "Photos you choose for widgets. The app keeps its own smaller copy. We never receive them.",
+     "Your pets: their names, outfits, friendship level and place on the screen.",
+     "The text and settings in your pet widgets.",
+     "Battery level and charging, used only to draw widgets and to let a pet react to charging."
+    ]
+   ]
+  ],
+  [
+   "Google phone backup",
+   [
+    "If Android backup is on, Google may keep a copy of your settings, pet names, friendship levels and widget text in your own Google account, so they return on a new phone. Your photos are not included."
+   ]
+  ],
+  [
+   "Purchases",
+   [
+    "Payments are handled by Google Play under Google's own privacy policy. We never see your card, bank or UPI details. Google Play tells the app what you bought, and that list is kept on your phone. We can see orders in our Google Play developer account, as Google provides them to us."
+   ]
+  ],
+  [
+   "Permissions",
+   [
+    [
+     "Display over other apps: lets a pet sit on top of your screen. The app does not read what is on the screen.",
+     "Notifications: shows that a pet is out, with a button to send it home.",
+     "Start with the phone: updates your widgets after a restart.",
+     "Storage, only on Android 9 and older: saves a picture when you ask.",
+     "Photos are picked with your phone's own photo picker, so the app sees only the ones you choose."
+    ]
+   ]
+  ],
+  [
+   "Deleting your data",
+   [
+    "Remove things inside the app, or uninstall it to delete everything it keeps on your phone. A backup copy can be deleted in your Google account."
+   ]
+  ],
+  [
+   "Children",
+   [
+    "The app is not directed at children under 13, and we do not knowingly collect information from them."
+   ]
+  ],
+  [
+   "Changes",
+   [
+    "If this policy changes, the new version will be on this page with a new date."
+   ]
+  ]
+ ]
+}

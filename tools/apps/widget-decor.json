@@ -1,0 +1,89 @@
+{
+ "id": "widget-decor",
+ "order": 30,
+ "kind": "app",
+ "name": "Widget Decor",
+ "package": "com.mantel.widgets",
+ "line": "Photo frame, clock and calendar widgets with your own pictures.",
+ "cover": "Two phones showing photo, clock and calendar widgets",
+ "play": "",
+ "shot": [
+  540,
+  960
+ ],
+ "shots": [
+  "A sticky note widget with a photo",
+  "Choosing from many widget looks",
+  "A whole matching home screen",
+  "More widgets"
+ ],
+ "about": [
+  "Add your photos once and every widget shows them. Pick frames, clocks, calendars, countdowns, sticky notes, neon signs and battery rings."
+ ],
+ "points": [
+  "Real frames for your own photos",
+  "Matching sets for the whole screen",
+  "Change colours, text and photos in seconds",
+  "Your photos stay on your phone"
+ ],
+ "privacy_date": "26 December 2026",
+ "privacy": [
+  [
+   "What we collect",
+   [
+    "We do not collect any personal data. There is no account, no ads and no tracking. We do not run a server, so what you make in the app stays on your phone, except where this page says otherwise."
+   ]
+  ],
+  [
+   "What stays on your phone",
+   [
+    [
+     "Photos you choose. The app keeps its own smaller copy to show in your widgets. We never receive them.",
+     "Your widgets and notes: the text, dates, colours and settings you enter.",
+     "Battery level, charging and storage, used only to draw battery and storage widgets."
+    ]
+   ]
+  ],
+  [
+   "Google phone backup",
+   [
+    "Widget Decor is not included in Android backup."
+   ]
+  ],
+  [
+   "Purchases",
+   [
+    "Payments are handled by Google Play under Google's own privacy policy. We never see your card, bank or UPI details. Google Play tells the app what you bought, and that list is kept on your phone. We can see orders in our Google Play developer account, as Google provides them to us."
+   ]
+  ],
+  [
+   "Permissions",
+   [
+    [
+     "Start with the phone: updates your widgets after a restart.",
+     "Wallpaper: used only if you choose to go back to your phone's default wallpaper.",
+     "Storage, only on Android 9 and older: saves a picture when you ask.",
+     "Photos are picked with your phone's own photo picker, so the app sees only the ones you choose."
+    ]
+   ]
+  ],
+  [
+   "Deleting your data",
+   [
+    "Remove things inside the app, or uninstall it to delete everything it keeps on your phone."
+   ]
+  ],
+  [
+   "Children",
+   [
+    "The app is not directed at children under 13, and we do not knowingly collect information from them."
+   ]
+  ],
+  [
+   "Changes",
+   [
+    "If this policy changes, the new version will be on this page with a new date."
+   ]
+  ]
+ ]
+}

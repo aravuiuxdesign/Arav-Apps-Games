@@ -1,0 +1,70 @@
+{
+ "id": "banner-lords",
+ "order": 20,
+ "kind": "game",
+ "name": "Banner Lords",
+ "package": "com.aravuiux.bannerlords",
+ "line": "The first war. Build your army and hold the line.",
+ "cover": "A queen and an orc warlord ready to fight",
+ "play": "",
+ "shot": [
+  960,
+  540
+ ],
+ "shots": [
+  "A battle at Castle Vale",
+  "Fighting the dragon",
+  "A battle at night",
+  "Choosing a side",
+  "A battle in the desert",
+  "A battle in the jungle"
+ ],
+ "about": [
+  "The line has fallen, and eight free peoples want it back. Pick a side and fight across nine battlefields in a bright cartoon war."
+ ],
+ "points": [
+  "16 armies",
+  "80 story levels",
+  "Dragon fights and wave battles",
+  "Plays offline"
+ ],
+ "privacy_date": "26 December 2026",
+ "privacy": [
+  [
+   "What we collect",
+   [
+    "We do not collect any personal data. The game has no accounts, no ads and no tracking tools. It does not ask for your name, contacts, photos, microphone or location."
+   ]
+  ],
+  [
+   "What stays on your phone",
+   [
+    "Your progress, settings and the items you own are saved on your phone. If Android backup is on, Google may keep a copy in your own Google account. We cannot see it. Uninstalling the game removes the copy on your phone."
+   ]
+  ],
+  [
+   "Purchases",
+   [
+    "Payments are handled by Google Play under Google's own privacy policy. We never see your card, bank or UPI details. Google Play tells the app what you bought, and that list is kept on your phone. We can see orders in our Google Play developer account, as Google provides them to us."
+   ]
+  ],
+  [
+   "Internet",
+   [
+    "The game uses the internet only to reach Google Play for prices and purchases."
+   ]
+  ],
+  [
+   "Children",
+   [
+    "The game is not directed at children under 13, and we do not knowingly collect information from them."
+   ]
+  ],
+  [
+   "Changes",
+   [
+    "If this policy changes, the new version will be on this page with a new date."
+   ]
+  ]
+ ]
+}

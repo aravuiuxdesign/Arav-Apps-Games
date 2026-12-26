@@ -1,0 +1,11 @@
+banner-lords-2/
+banner-lords-2/privacy/
+support/
+banner-lords/
+banner-lords/privacy/
+widget-decor/
+widget-decor/privacy/
+pet-companion/
+pet-companion/privacy/
+wallpaper-muse/
+wallpaper-muse/privacy/

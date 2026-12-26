@@ -1,0 +1,71 @@
+{
+ "id": "banner-lords-2",
+ "order": 10,
+ "kind": "game",
+ "name": "Banner Lords 2: The Last Banner",
+ "package": "com.aravuiux.wargame",
+ "line": "Lead 16 armies and save the last banner.",
+ "cover": "Queen Rowena and an orc warlord face each other in front of a castle",
+ "play": "",
+ "shot": [
+  960,
+  540
+ ],
+ "shots": [
+  "A battle at Castle Vale",
+  "Fighting the dragon at Ember Peak",
+  "A boss battle at night",
+  "Choosing an army",
+  "A battle in the desert",
+  "A battle in the jungle"
+ ],
+ "about": [
+  "Eight peoples guard eight Banners. As long as one still flies, the sun rises. Now the Black Crown is coming for all of them.",
+  "Mine gold, train troops, build towers and lead your hero into the fight."
+ ],
+ "points": [
+  "16 armies with their own heroes and towers",
+  "80 story levels with animated scenes",
+  "Legendary heroes you can try before you buy",
+  "Plays offline"
+ ],
+ "privacy_date": "26 December 2026",
+ "privacy": [
+  [
+   "What we collect",
+   [
+    "We do not collect any personal data. The game has no accounts, no ads and no tracking tools. It does not ask for your name, contacts, photos, microphone or location."
+   ]
+  ],
+  [
+   "What stays on your phone",
+   [
+    "Your progress, settings and the items you own are saved on your phone. If Android backup is on, Google may keep a copy in your own Google account. We cannot see it. Uninstalling the game removes the copy on your phone."
+   ]
+  ],
+  [
+   "Purchases",
+   [
+    "Payments are handled by Google Play under Google's own privacy policy. We never see your card, bank or UPI details. Google Play tells the app what you bought, and that list is kept on your phone. We can see orders in our Google Play developer account, as Google provides them to us."
+   ]
+  ],
+  [
+   "Internet",
+   [
+    "The game uses the internet only to reach Google Play for prices and purchases."
+   ]
+  ],
+  [
+   "Children",
+   [
+    "The game is not directed at children under 13, and we do not knowingly collect information from them."
+   ]
+  ],
+  [
+   "Changes",
+   [
+    "If this policy changes, the new version will be on this page with a new date."
+   ]
+  ]
+ ]
+}
