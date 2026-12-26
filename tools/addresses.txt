@@ -9,3 +9,7 @@ wordiqo/
 wordiqo/privacy/
 pawssible/
 pawssible/privacy/
+doodle-brain/
+doodle-brain/privacy/
+rio/
+rio/privacy/

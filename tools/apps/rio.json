@@ -1,0 +1,67 @@
+{
+ "id": "rio",
+ "order": 60,
+ "kind": "game",
+ "name": "Rio: The Long Way Home",
+ "package": "com.aravuiux.rio",
+ "line": "A lost puppy, a deep jungle and one way home.",
+ "cover": "Rio the puppy running through a jungle with a waterfall",
+ "play": "",
+ "shot": [
+  960,
+  540
+ ],
+ "shots": [
+  "Rio running towards a mushroom",
+  "Meeting Kiki the parrot",
+  "Running along a fallen tree",
+  "Fang the jackal",
+  "Following fireflies in the dark",
+  "The Lantern Keeper",
+  "The opening story",
+  "The start screen"
+ ],
+ "about": [
+  "Rio falls out of the family car deep in the jungle. Now he has to find his own way home.",
+  "Run, jump and bounce through the first chapter, and meet the animals who help him, and the one who does not."
+ ],
+ "points": [
+  "10 story levels in Chapter 1",
+  "A painted opening film with its own music",
+  "A different goal in every level",
+  "Plays offline"
+ ],
+ "privacy_date": "26 December 2026",
+ "privacy": [
+  [
+   "What we collect",
+   [
+    "We do not collect any personal data. The game has no accounts, no ads and no tracking tools. It does not ask for your name, contacts, photos, microphone or location."
+   ]
+  ],
+  [
+   "What stays on your phone",
+   [
+    "Your progress and settings are saved on your phone. If Android backup is on, Google may keep a copy in your own Google account. We cannot see it. Uninstalling the game removes the copy on your phone."
+   ]
+  ],
+  [
+   "Internet",
+   [
+    "The game does not use the internet."
+   ]
+  ],
+  [
+   "Children",
+   [
+    "The game is not directed at children under 13, and we do not knowingly collect information from them."
+   ]
+  ],
+  [
+   "Changes",
+   [
+    "If this policy changes, the new version will be on this page with a new date."
+   ]
+  ]
+ ]
+}

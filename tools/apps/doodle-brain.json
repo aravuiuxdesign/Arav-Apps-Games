@@ -1,0 +1,72 @@
+{
+ "id": "doodle-brain",
+ "order": 50,
+ "kind": "game",
+ "name": "Doodle Brain",
+ "package": "com.aravuiux.doodlebrain",
+ "line": "110 tricky puzzles drawn in crayon.",
+ "cover": "Doodle Brain and its crayon brain with a light bulb",
+ "play": "",
+ "shot": [
+  540,
+  960
+ ],
+ "shots": [
+  "Feeding a hungry boy",
+  "Pouring juice",
+  "A spider in the bedroom",
+  "Which is the biggest?",
+  "Balloons on strings",
+  "Taking everyone across the river",
+  "List of levels"
+ ],
+ "about": [
+  "Open the notebook. Every page is a little problem, and the obvious answer is usually wrong.",
+  "Every object on the page really moves, so pick things up, turn them, shake them and see what happens."
+ ],
+ "points": [
+  "110 short puzzles in 5 chapters",
+  "Word tricks, memory games and logic riddles",
+  "A daily gift that grows when you come back",
+  "Plays offline"
+ ],
+ "privacy_date": "26 December 2026",
+ "privacy": [
+  [
+   "What we collect",
+   [
+    "We do not collect any personal data. The game has no accounts, no ads and no tracking tools. It does not ask for your name, contacts, photos, microphone or location."
+   ]
+  ],
+  [
+   "What stays on your phone",
+   [
+    "Your progress and settings are saved on your phone. Uninstalling the game removes the copy on your phone."
+   ]
+  ],
+  [
+   "Purchases",
+   [
+    "Payments are handled by Google Play under Google's own privacy policy. We never see your card, bank or UPI details. Google Play tells the app what you bought, and that is kept on your phone. We can see orders in our Google Play developer account, as Google provides them to us."
+   ]
+  ],
+  [
+   "Motion sensor",
+   [
+    "The motion sensor is used only while you play, to notice when you shake the phone in a puzzle. Nothing from it is saved or sent."
+   ]
+  ],
+  [
+   "Children",
+   [
+    "The game is not directed at children under 13, and we do not knowingly collect information from them."
+   ]
+  ],
+  [
+   "Changes",
+   [
+    "If this policy changes, the new version will be on this page with a new date."
+   ]
+  ]
+ ]
+}
