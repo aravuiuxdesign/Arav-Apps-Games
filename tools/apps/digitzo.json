@@ -1,0 +1,67 @@
+{
+ "id": "digitzo",
+ "order": 30,
+ "kind": "game",
+ "name": "Digitzo",
+ "package": "com.aravuiux.digitzo",
+ "line": "22 maths games, a daily ten and duels with friends.",
+ "cover": "Digitzo and its purple plus-sign mascot laughing",
+ "play": "",
+ "shot": [
+  540,
+  960
+ ],
+ "shots": [
+  "Home screen with the daily challenge",
+  "List of maths games",
+  "A duel against the computer",
+  "Balance puzzle",
+  "Clock game",
+  "Sudoku",
+  "Discount question",
+  "Shape puzzle"
+ ],
+ "about": [
+  "Digitzo turns maths into quick, bright games. Play for a minute or climb from Beginner to Expert.",
+  "Answer ten mixed questions a day, beat your best in a 60 second sprint, or see who is faster in a duel."
+ ],
+ "points": [
+  "22 games, from times tables to sudoku",
+  "Four levels: Beginner, School, Competitive and Expert",
+  "Duel a friend with a four-letter code",
+  "Works offline, except friend duels"
+ ],
+ "privacy_date": "26 December 2026",
+ "privacy": [
+  [
+   "What we collect",
+   [
+    "We do not collect any personal data. The game has no accounts, no ads and no tracking tools. It does not ask for your name, contacts, photos, microphone or location."
+   ]
+  ],
+  [
+   "What stays on your phone",
+   [
+    "Your progress, scores and settings are saved on your phone. If Android backup is on, Google may keep a copy in your own Google account. We cannot see it. Uninstalling the game removes the copy on your phone."
+   ]
+  ],
+  [
+   "Friend duels",
+   [
+    "When you play a friend, the two phones connect to each other. A free public service called PeerJS helps them find each other and may carry the duel between them if they cannot connect directly. Google's public connection server also helps with the link. They see your internet (IP) address and the game code. Your friend's phone also receives your IP address, your scores and your answers during the duel. We do not store any of this. If you do not use friend duels, none of it happens."
+   ]
+  ],
+  [
+   "Children",
+   [
+    "The game is not directed at children under 13, and we do not knowingly collect information from them."
+   ]
+  ],
+  [
+   "Changes",
+   [
+    "If this policy changes, the new version will be on this page with a new date."
+   ]
+  ]
+ ]
+}

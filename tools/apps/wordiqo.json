@@ -1,0 +1,73 @@
+{
+ "id": "wordiqo",
+ "order": 40,
+ "kind": "game",
+ "name": "WordiQo",
+ "package": "com.aravuiux.wordiqo",
+ "line": "Spelling bee, word games and duels with friends.",
+ "cover": "WordiQo and its smiling bee",
+ "play": "",
+ "shot": [
+  540,
+  960
+ ],
+ "shots": [
+  "Home screen with the Spelling Bee",
+  "Spelling a word",
+  "List of word games",
+  "A duel with a friend",
+  "Finding hidden words",
+  "Picture words",
+  "Fixing a sentence",
+  "Word iQ result"
+ ],
+ "about": [
+  "WordiQo turns English into quick, bright games. Climb the Spelling Bee from School to World Champion and learn why each answer is right.",
+  "Missed a word? WordiQo remembers it so you can practise it again."
+ ],
+ "points": [
+  "25 word, spelling and grammar games",
+  "Four levels: Starter, School, College and Pro",
+  "A new mystery word every day",
+  "Works offline, except friend duels"
+ ],
+ "privacy_date": "26 December 2026",
+ "privacy": [
+  [
+   "What we collect",
+   [
+    "We do not collect any personal data. The game has no accounts, no ads and no tracking tools. It does not ask for your name, contacts, photos, microphone or location."
+   ]
+  ],
+  [
+   "What stays on your phone",
+   [
+    "Your progress, scores and settings are saved on your phone. If Android backup is on, Google may keep a copy in your own Google account. We cannot see it. Uninstalling the game removes the copy on your phone."
+   ]
+  ],
+  [
+   "Reading words aloud",
+   [
+    "Words are read aloud by the text-to-speech engine already on your phone, often Google's. Only the word or sentence on the screen is given to it."
+   ]
+  ],
+  [
+   "Friend duels",
+   [
+    "When you play a friend, the two phones connect to each other. A free public service called PeerJS helps them find each other and may carry the duel between them if they cannot connect directly. Google's public connection server also helps with the link. They see your internet (IP) address and the game code. Your friend's phone also receives your IP address, your scores and your answers during the duel. We do not store any of this. If you do not use friend duels, none of it happens."
+   ]
+  ],
+  [
+   "Children",
+   [
+    "The game is not directed at children under 13, and we do not knowingly collect information from them."
+   ]
+  ],
+  [
+   "Changes",
+   [
+    "If this policy changes, the new version will be on this page with a new date."
+   ]
+  ]
+ ]
+}
