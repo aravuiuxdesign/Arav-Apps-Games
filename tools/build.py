@@ -27,7 +27,8 @@ def head(title, desc, up, img=''):
 <header class="top"><a class="brand" href="{up or './'}">{e(N)}</a><nav><a href="{up}#games">Games</a><a href="{up}#apps">Apps</a><a href="{up}support/">Support</a></nav></header>
 '''
 def foot(up): return f'<footer class="end"><span>{e(N)}</span><a href="{up}support/">Support and privacy</a></footer>\n</body>\n</html>\n'
-def contact(): return f'<a href="mailto:{SITE["email"]}">{SITE["email"]}</a>' if SITE.get('email') else ''
+def contact(a={}):  # an app can have its own "email"; otherwise the website's email is used
+    m = a.get('email') or SITE.get('email'); return f'<a href="mailto:{m}">{m}</a>' if m else ''
 def write(p, s):
     os.makedirs(os.path.dirname(R + p) or R, exist_ok=True); open(R + p, 'w').write(s); print('wrote', p)
 
@@ -52,7 +53,7 @@ def privacy(a):
     for h, parts in a['privacy']:
         body += f'<h2>{e(h)}</h2>\n'
         for p in parts: body += '<ul>' + ''.join('<li>' + e(x) + '</li>' for x in p) + '</ul>\n' if isinstance(p, list) else '<p>' + e(p) + '</p>\n'
-    c = contact(); body += '<h2>Contact</h2>\n<p>' + (f'Questions about privacy? Write to {c}.' if c else 'Questions about privacy? Use the developer contact on the Google Play page of ' + e(a['name']) + '.') + '</p>\n'
+    c = contact(a); body += '<h2>Contact</h2>\n<p>' + (f'Questions about privacy? Write to {c}.' if c else 'Questions about privacy? Use the developer contact on the Google Play page of ' + e(a['name']) + '.') + '</p>\n'
     write(a['id'] + '/privacy/index.html', f'''<!DOCTYPE html>
 <html lang="en">
 <head>
