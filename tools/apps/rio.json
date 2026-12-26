@@ -4,7 +4,7 @@
  "kind": "game",
  "name": "Rio: The Long Way Home",
  "package": "com.aravuiux.rio",
- "line": "A lost puppy, a deep jungle and one way home.",
+ "line": "A lost puppy, ten worlds and one way home.",
  "cover": "Rio the puppy running through a jungle with a waterfall",
  "play": "",
  "shot": [
@@ -12,23 +12,24 @@
   540
  ],
  "shots": [
-  "Rio running towards a mushroom",
-  "Meeting Kiki the parrot",
-  "Running along a fallen tree",
-  "Fang the jackal",
-  "Following fireflies in the dark",
-  "The Lantern Keeper",
-  "The opening story",
-  "The start screen"
+  "Jumping through the canopy",
+  "Endless run through the river world",
+  "Crossing the golden sands",
+  "Jumping over ice in the Frozen Pass",
+  "Riding the dragon",
+  "The Ember Hills",
+  "The Old Town at sunset",
+  "Rio at the door of his home"
  ],
  "about": [
-  "Rio falls out of the family car deep in the jungle. Now he has to find his own way home.",
-  "Run, jump and bounce through the first chapter, and meet the animals who help him, and the one who does not."
+  "One stormy night, Rio falls from the family car. Now he has to run home, through jungle, desert, fire and snow.",
+  "Somewhere at the end of the road, a light is still on."
  ],
  "points": [
-  "10 story levels in Chapter 1",
-  "A painted opening film with its own music",
-  "A different goal in every level",
+  "100 story levels in ten painted worlds",
+  "Story scenes from the first night to the last step",
+  "Endless run: beat your best score",
+  "New looks and collars for Rio",
   "Plays offline"
  ],
  "privacy_date": "26 December 2026",
@@ -46,9 +47,15 @@
    ]
   ],
   [
+   "Purchases",
+   [
+    "Payments are handled by Google Play under Google's own privacy policy. We never see your card, bank or UPI details. Google Play tells the app what you bought, and that list is kept on your phone. We can see orders in our Google Play developer account, as Google provides them to us."
+   ]
+  ],
+  [
    "Internet",
    [
-    "The game does not use the internet."
+    "The game uses the internet only to reach Google Play for prices and purchases."
    ]
   ],
   [
